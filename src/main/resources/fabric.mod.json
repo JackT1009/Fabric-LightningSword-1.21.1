@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "lightningsword",
+	"version": "${version}",
+	"name": "LightningSword",
+	"description": "A simple sword mod that on it's 10th strike will smite down an enemy",
+	"authors": [
+		"Jack"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/lightningsword/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"Jack.LightningSword.LightningSword"
+		],
+		"fabric-datagen": [
+			"Jack.LightningSword.LightningSwordDataGenerator"
+		],
+		"client": [
+			"Jack.LightningSword.LightningSwordClient"
+		]
+	},
+	"mixins": [
+		"lightningsword.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
