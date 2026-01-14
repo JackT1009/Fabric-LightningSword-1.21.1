@@ -39,14 +39,11 @@ public class LightningSword implements ModInitializer {
 
 				if (stack.getItem() instanceof LightningSwordItem) {
 					int ActiveKills = stack.getOrDefault(KILL_COUNT, 0);
-					ActiveKills++;
-					if (ActiveKills > 10) {
-						ActiveKills = 10;
+					if (ActiveKills < 10) {
+						ActiveKills++;
 						stack.set(KILL_COUNT, ActiveKills);
 					}
-					else {
-						stack.set(KILL_COUNT, ActiveKills);
-					}
+
 				} // This closes the Sword check
 			} // This closes the Player check
 		}); // This closes the Alarm (Note: it needs }); to close the parenthesis!)

@@ -25,9 +25,7 @@ public class LightningSwordItem extends SwordItem {
                 lightning.refreshPositionAfterTeleport(entity.getPos());
                 entity.getWorld().spawnEntity(lightning);
             }
-            ActiveKills = 0;
-            stack.set(LightningSword.KILL_COUNT, ActiveKills);
-
+            stack.set(LightningSword.KILL_COUNT, 0);
         }
         else {
             stack.set(LightningSword.KILL_COUNT, ActiveKills);
